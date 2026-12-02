@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="fr">
 <head>
@@ -29,6 +30,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="styles.css">
@@ -44,102 +46,385 @@
   }
   </script>
 </head>
+
+<body>
+
+  <div class="announcement">
+    <span class="live-dot"></span>
+    <span>Les bonnes connexions commencent par un bonjour.</span>
+    <a href="#rejoindre">Fais le premier pas <b>↗</b></a>
+  </div>
+
+  <header class="header">
+    <a class="brand" href="#accueil" aria-label="Échange de Contacts, accueil">
+      <span class="brand-symbol"><span>É</span></span>
+      <span class="brand-name">
+        ÉCHANGE <b>DE CONTACTS</b>
+        <small>CONNECTER • ÉCHANGER • GRANDIR</small>
+      </span>
+    </a>
+
+    <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav">
+      <span></span><span></span>
+    </button>
+
+    <nav class="nav" id="main-nav" aria-label="Navigation principale">
+      <a href="#vision">La vision</a>
+      <a href="#univers">Les connexions</a>
+      <a href="#parcours">Le parcours</a>
+      <a href="#confiance">La confiance</a>
+      <a class="nav-button" href="https://chat.whatsapp.com/HqL2VlmfJvXASSTS8LPaEp?s=cl&p=a&iam=2" target="_blank" rel="noopener noreferrer">
+        Rejoindre le groupe <span>↗</span>
+      </a>
+    </nav>
+  </header>
+
   <main>
+
     <section class="hero" id="accueil">
-      <div class="hero-grid"></div><div class="hero-aura aura-one"></div><div class="hero-aura aura-two"></div>
+      <div class="hero-grid"></div>
+      <div class="hero-aura aura-one"></div>
+      <div class="hero-aura aura-two"></div>
+
       <div class="hero-inner">
         <div class="hero-copy reveal">
-          <div class="eyebrow"><span class="eyebrow-line"></span> LE POINT DE DÉPART DE GRANDES RENCONTRES</div>
-          <h1>Ton prochain<br>contact pourrait<br><em>tout changer.</em></h1>
-          <p class="hero-description">Une idée, une rencontre, une nouvelle porte qui s'ouvre. Entre dans une communauté où les échanges rapprochent les personnes et font circuler les opportunités.</p>
-          <div class="hero-actions">
-            <a class="button button-main" href="https://chat.whatsapp.com/HqL2VlmfJvXASSTS8LPaEp?s=cl&p=a&iam=2" target="_blank" rel="noopener noreferrer"><span class="wa-icon">◉</span> Je rejoins la communauté <span class="arrow">↗</span></a>
-            <a class="button button-text" href="#vision">Explorer la communauté <span>↓</span></a>
+          <div class="eyebrow">
+            <span class="eyebrow-line"></span>
+            LE POINT DE DÉPART DE GRANDES RENCONTRES
           </div>
-          <div class="hero-proof"><div class="proof-avatars"><i>🤝</i><i>🌍</i><i>💡</i></div><span><b>Un espace ouvert à tous</b><small>Étudiants · Entrepreneurs · Curieux · Professionnels</small></span></div>
+
+          <h1>Ton prochain<br>contact pourrait<br><em>tout changer.</em></h1>
+
+          <p class="hero-description">
+            Une idée, une rencontre, une nouvelle porte qui s'ouvre.
+            Entre dans une communauté où les échanges rapprochent les
+            personnes et font circuler les opportunités.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-main" href="https://chat.whatsapp.com/HqL2VlmfJvXASSTS8LPaEp?s=cl&p=a&iam=2" target="_blank" rel="noopener noreferrer">
+              <span class="wa-icon">◉</span>
+              Je rejoins la communauté
+              <span class="arrow">↗</span>
+            </a>
+
+            <a class="button button-text" href="#vision">
+              Explorer la communauté <span>↓</span>
+            </a>
+          </div>
+
+          <div class="hero-proof">
+            <div class="proof-avatars">
+              <i>🤝</i><i>🌍</i><i>💡</i>
+            </div>
+            <span>
+              <b>Un espace ouvert à tous</b>
+              <small>Étudiants · Entrepreneurs · Curieux · Professionnels</small>
+            </span>
+          </div>
         </div>
+
         <div class="hero-visual reveal" aria-label="Illustration graphique de connexions entre personnes">
-          <div class="visual-orbit orbit-outer"></div><div class="visual-orbit orbit-inner"></div>
-          <div class="visual-cross cross-a"></div><div class="visual-cross cross-b"></div>
-          <div class="core-glass"><div class="core-spark">✳</div><div class="core-handshake">🤝</div><span>LA CONNEXION<br>COMMENCE ICI</span></div>
-          <div class="float-chip chip-top"><span class="chip-icon mint">✦</span><span><b>Une idée</b><small>à partager</small></span></div>
-          <div class="float-chip chip-right"><span class="chip-icon violet">↗</span><span><b>Un projet</b><small>à développer</small></span></div>
-          <div class="float-chip chip-bottom"><span class="chip-icon orange">♡</span><span><b>Une rencontre</b><small>à vivre</small></span></div>
-          <div class="visual-label label-left">01 — DÉCOUVRIR</div><div class="visual-label label-right">02 — CONNECTER</div>
+          <div class="visual-orbit orbit-outer"></div>
+          <div class="visual-orbit orbit-inner"></div>
+          <div class="visual-cross cross-a"></div>
+          <div class="visual-cross cross-b"></div>
+
+          <div class="core-glass">
+            <div class="core-spark">✳</div>
+            <div class="core-handshake">🤝</div>
+            <span>LA CONNEXION<br>COMMENCE ICI</span>
+          </div>
+
+          <div class="float-chip chip-top">
+            <span class="chip-icon mint">✦</span>
+            <span><b>Une idée</b><small>à partager</small></span>
+          </div>
+
+          <div class="float-chip chip-right">
+            <span class="chip-icon violet">↗</span>
+            <span><b>Un projet</b><small>à développer</small></span>
+          </div>
+
+          <div class="float-chip chip-bottom">
+            <span class="chip-icon orange">♡</span>
+            <span><b>Une rencontre</b><small>à vivre</small></span>
+          </div>
+
+          <div class="visual-label label-left">01 — DÉCOUVRIR</div>
+          <div class="visual-label label-right">02 — CONNECTER</div>
         </div>
       </div>
-      <div class="hero-bottom"><span>UNE COMMUNAUTÉ FRANCOPHONE</span><span class="scroll-cue">DÉFILER POUR DÉCOUVRIR <b>↓</b></span><span>ENSEMBLE, PLUS LOIN.</span></div>
+
+      <div class="hero-bottom">
+        <span>UNE COMMUNAUTÉ FRANCOPHONE</span>
+        <span class="scroll-cue">DÉFILER POUR DÉCOUVRIR <b>↓</b></span>
+        <span>ENSEMBLE, PLUS LOIN.</span>
+      </div>
     </section>
 
-    <section class="ticker" aria-label="Valeurs de la communauté"><div class="ticker-track"><span>RENCONTRES AUTHENTIQUES</span><b>✳</b><span>IDÉES QUI CIRCULENT</span><b>✳</b><span>OPPORTUNITÉS À DÉCOUVRIR</span><b>✳</b><span>CONNEXIONS HUMAINES</span><b>✳</b><span>RENCONTRES AUTHENTIQUES</span><b>✳</b><span>IDÉES QUI CIRCULENT</span><b>✳</b><span>OPPORTUNITÉS À DÉCOUVRIR</span><b>✳</b><span>CONNEXIONS HUMAINES</span><b>✳</b></div></section>
+    <section class="ticker" aria-label="Valeurs de la communauté">
+      <div class="ticker-track">
+        <span>RENCONTRES AUTHENTIQUES</span><b>✳</b>
+        <span>IDÉES QUI CIRCULENT</span><b>✳</b>
+        <span>OPPORTUNITÉS À DÉCOUVRIR</span><b>✳</b>
+        <span>CONNEXIONS HUMAINES</span><b>✳</b>
+        <span>RENCONTRES AUTHENTIQUES</span><b>✳</b>
+        <span>IDÉES QUI CIRCULENT</span><b>✳</b>
+        <span>OPPORTUNITÉS À DÉCOUVRIR</span><b>✳</b>
+        <span>CONNEXIONS HUMAINES</span><b>✳</b>
+      </div>
+    </section>
 
     <section class="section vision-section" id="vision">
       <div class="section-tag reveal"><span>01</span> NOTRE VISION</div>
+
       <div class="vision-layout">
         <h2 class="reveal">Le monde avance<br>grâce à ceux qui<br><em>se connectent.</em></h2>
-        <div class="vision-text reveal"><p>Échange de Contacts est un espace de rencontre et de partage. Ici, chacun peut élargir son cercle, faire découvrir ses idées et apprendre des expériences des autres.</p><p>Pas besoin d'avoir un grand réseau pour commencer. Il suffit d'être ouvert à l'échange, curieux et respectueux.</p><a class="inline-link" href="#parcours">Voir comment ça marche <span>↗</span></a></div>
+
+        <div class="vision-text reveal">
+          <p>
+            Échange de Contacts est un espace de rencontre et de partage.
+            Ici, chacun peut élargir son cercle, faire découvrir ses idées
+            et apprendre des expériences des autres.
+          </p>
+          <p>
+            Pas besoin d'avoir un grand réseau pour commencer.
+            Il suffit d'être ouvert à l'échange, curieux et respectueux.
+          </p>
+          <a class="inline-link" href="#parcours">Voir comment ça marche <span>↗</span></a>
+        </div>
       </div>
-      <div class="manifesto reveal"><div class="manifesto-mark">“</div><p>Une connexion n'est pas seulement<br>un nom dans un répertoire.<br><em>C'est peut-être le début d'une histoire.</em></p><span>LA PHILOSOPHIE ÉCHANGE DE CONTACTS</span></div>
+
+      <div class="manifesto reveal">
+        <div class="manifesto-mark">“</div>
+        <p>
+          Une connexion n'est pas seulement<br>
+          un nom dans un répertoire.<br>
+          <em>C'est peut-être le début d'une histoire.</em>
+        </p>
+        <span>LA PHILOSOPHIE ÉCHANGE DE CONTACTS</span>
+      </div>
     </section>
 
     <section class="section universe-section" id="univers">
       <div class="section-tag reveal"><span>02</span> TON UNIVERS DE CONNEXIONS</div>
-      <div class="section-heading reveal"><h2>Plusieurs horizons.<br><em>Une même envie d'avancer.</em></h2><p>Chaque personne a quelque chose à partager. Voici quelques pistes pour commencer la conversation.</p></div>
-      <div class="universe-grid">
-        <article class="universe-card card-large reveal"><div class="card-topline"><span>01 / INITIATIVES</span><span class="card-arrow">↗</span></div><div class="universe-illustration ill-business"><span class="orbital"></span><span class="emoji">🚀</span><i>✦</i></div><div><h3>Entrepreneuriat & projets</h3><p>Parle de tes idées, découvre des initiatives et échange avec des personnes qui aiment construire.</p></div></article>
-        <article class="universe-card reveal"><div class="card-topline"><span>02 / SAVOIR</span><span class="card-arrow">↗</span></div><div class="universe-illustration ill-learning"><span class="emoji">📚</span><i>✳</i></div><div><h3>Études & apprentissage</h3><p>Partage tes connaissances, tes expériences et tes envies d'apprendre.</p></div></article>
-        <article class="universe-card reveal"><div class="card-topline"><span>03 / CARRIÈRE</span><span class="card-arrow">↗</span></div><div class="universe-illustration ill-career"><span class="emoji">💼</span><i>↗</i></div><div><h3>Carrière & opportunités</h3><p>Échange autour des métiers, des compétences et des pistes professionnelles.</p></div></article>
-        <article class="universe-card reveal"><div class="card-topline"><span>04 / HUMAIN</span><span class="card-arrow">↗</span></div><div class="universe-illustration ill-people"><span class="emoji">🌍</span><i>♡</i></div><div><h3>Rencontres & entraide</h3><p>Fais connaissance, crée des liens et encourage les autres avec bienveillance.</p></div></article>
+
+      <div class="section-heading reveal">
+        <h2>Plusieurs horizons.<br><em>Une même envie d'avancer.</em></h2>
+        <p>Chaque personne a quelque chose à partager. Voici quelques pistes pour commencer la conversation.</p>
       </div>
-      <p class="note-small reveal">Ces thèmes sont des idées d'échange, pas des services garantis ni des offres vérifiées.</p>
+
+      <div class="universe-grid">
+        <article class="universe-card card-large reveal">
+          <div class="card-topline"><span>01 / INITIATIVES</span><span class="card-arrow">↗</span></div>
+          <div class="universe-illustration ill-business">
+            <span class="orbital"></span><span class="emoji">🚀</span><i>✦</i>
+          </div>
+          <div>
+            <h3>Entrepreneuriat & projets</h3>
+            <p>Parle de tes idées, découvre des initiatives et échange avec des personnes qui aiment construire.</p>
+          </div>
+        </article>
+
+        <article class="universe-card reveal">
+          <div class="card-topline"><span>02 / SAVOIR</span><span class="card-arrow">↗</span></div>
+          <div class="universe-illustration ill-learning">
+            <span class="emoji">📚</span><i>✳</i>
+          </div>
+          <div>
+            <h3>Études & apprentissage</h3>
+            <p>Partage tes connaissances, tes expériences et tes envies d'apprendre.</p>
+          </div>
+        </article>
+
+        <article class="universe-card reveal">
+          <div class="card-topline"><span>03 / CARRIÈRE</span><span class="card-arrow">↗</span></div>
+          <div class="universe-illustration ill-career">
+            <span class="emoji">💼</span><i>↗</i>
+          </div>
+          <div>
+            <h3>Carrière & opportunités</h3>
+            <p>Échange autour des métiers, des compétences et des pistes professionnelles.</p>
+          </div>
+        </article>
+
+        <article class="universe-card reveal">
+          <div class="card-topline"><span>04 / HUMAIN</span><span class="card-arrow">↗</span></div>
+          <div class="universe-illustration ill-people">
+            <span class="emoji">🌍</span><i>♡</i>
+          </div>
+          <div>
+            <h3>Rencontres & entraide</h3>
+            <p>Fais connaissance, crée des liens et encourage les autres avec bienveillance.</p>
+          </div>
+        </article>
+      </div>
+
+      <p class="note-small reveal">
+        Ces thèmes sont des idées d'échange, pas des services garantis ni des offres vérifiées.
+      </p>
     </section>
 
     <section class="path-section" id="parcours">
-      <div class="path-glow"></div><div class="section path-content">
+      <div class="path-glow"></div>
+
+      <div class="section path-content">
         <div class="section-tag light-tag reveal"><span>03</span> TON PREMIER PAS</div>
-        <div class="section-heading path-heading reveal"><h2>Trois étapes.<br><em>Et la conversation commence.</em></h2><p>Pas de long formulaire : tu passes par WhatsApp pour demander à rejoindre le groupe.</p></div>
-        <div class="path-steps">
-          <article class="path-step reveal"><span class="step-number">01</span><div class="step-icon">↗</div><h3>Ouvre l'invitation</h3><p>Appuie sur le bouton pour accéder au lien officiel du groupe WhatsApp.</p></article>
-          <article class="path-step reveal"><span class="step-number">02</span><div class="step-icon">＋</div><h3>Demande à rejoindre</h3><p>Dans WhatsApp, suis les instructions pour envoyer ta demande d'adhésion.</p></article>
-          <article class="path-step reveal"><span class="step-number">03</span><div class="step-icon">✳</div><h3>Présente-toi</h3><p>Si ta demande est acceptée, dis bonjour et participe aux échanges avec respect.</p></article>
+
+        <div class="section-heading path-heading reveal">
+          <h2>Trois étapes.<br><em>Et la conversation commence.</em></h2>
+          <p>Pas de long formulaire : tu passes par WhatsApp pour demander à rejoindre le groupe.</p>
         </div>
-        <div class="path-cta reveal"><a class="button button-main" href="https://chat.whatsapp.com/HqL2VlmfJvXASSTS8LPaEp?s=cl&p=a&iam=2" target="_blank" rel="noopener noreferrer">Accéder au groupe WhatsApp <span class="arrow">↗</span></a><small>L'adhésion peut nécessiter l'approbation des administrateurs.</small></div>
+
+        <div class="path-steps">
+          <article class="path-step reveal">
+            <span class="step-number">01</span>
+            <div class="step-icon">↗</div>
+            <h3>Ouvre l'invitation</h3>
+            <p>Appuie sur le bouton pour accéder au lien officiel du groupe WhatsApp.</p>
+          </article>
+
+          <article class="path-step reveal">
+            <span class="step-number">02</span>
+            <div class="step-icon">＋</div>
+            <h3>Demande à rejoindre</h3>
+            <p>Dans WhatsApp, suis les instructions pour envoyer ta demande d'adhésion.</p>
+          </article>
+
+          <article class="path-step reveal">
+            <span class="step-number">03</span>
+            <div class="step-icon">✳</div>
+            <h3>Présente-toi</h3>
+            <p>Si ta demande est acceptée, dis bonjour et participe aux échanges avec respect.</p>
+          </article>
+        </div>
+
+        <div class="path-cta reveal">
+          <a class="button button-main" href="https://chat.whatsapp.com/HqL2VlmfJvXASSTS8LPaEp?s=cl&p=a&iam=2" target="_blank" rel="noopener noreferrer">
+            Accéder au groupe WhatsApp <span class="arrow">↗</span>
+          </a>
+          <small>L'adhésion peut nécessiter l'approbation des administrateurs.</small>
+        </div>
       </div>
     </section>
 
     <section class="section trust-section" id="confiance">
       <div class="section-tag reveal"><span>04</span> LA CONFIANCE AVANT TOUT</div>
+
       <div class="trust-layout">
-        <div class="trust-copy reveal"><h2>Les bonnes connexions<br>se construisent<br><em>dans le respect.</em></h2><p>Une communauté utile est une communauté où chacun se sent libre de participer sans pression, dans un climat de confiance.</p><a class="inline-link" href="confidentialite.html">Lire notre politique de confidentialité <span>↗</span></a></div>
+        <div class="trust-copy reveal">
+          <h2>Les bonnes connexions<br>se construisent<br><em>dans le respect.</em></h2>
+          <p>Une communauté utile est une communauté où chacun se sent libre de participer sans pression, dans un climat de confiance.</p>
+          <a class="inline-link" href="confidentialite.html">Lire notre politique de confidentialité <span>↗</span></a>
+        </div>
+
         <div class="trust-list reveal">
-          <div class="trust-item"><span>✓</span><div><b>Respect mutuel</b><p>Pas d'insultes, de harcèlement ni de discrimination.</p></div></div>
-          <div class="trust-item"><span>✓</span><div><b>Échanges utiles</b><p>Évite le spam, les publicités abusives et les messages répétitifs.</p></div></div>
-          <div class="trust-item"><span>✓</span><div><b>Coordonnées protégées</b><p>Demande toujours l'accord d'une personne avant de partager ses informations.</p></div></div>
-          <div class="trust-item"><span>✓</span><div><b>Vigilance collective</b><p>Vérifie les contacts et les propositions. Méfie-toi des demandes d'argent et des promesses trop belles.</p></div></div>
+          <div class="trust-item">
+            <span>✓</span>
+            <div><b>Respect mutuel</b><p>Pas d'insultes, de harcèlement ni de discrimination.</p></div>
+          </div>
+
+          <div class="trust-item">
+            <span>✓</span>
+            <div><b>Échanges utiles</b><p>Évite le spam, les publicités abusives et les messages répétitifs.</p></div>
+          </div>
+
+          <div class="trust-item">
+            <span>✓</span>
+            <div><b>Coordonnées protégées</b><p>Demande toujours l'accord d'une personne avant de partager ses informations.</p></div>
+          </div>
+
+          <div class="trust-item">
+            <span>✓</span>
+            <div><b>Vigilance collective</b><p>Vérifie les contacts et les propositions. Méfie-toi des demandes d'argent et des promesses trop belles.</p></div>
+          </div>
         </div>
       </div>
-      <div class="safety-banner reveal"><span class="safety-symbol">⌑</span><p><b>Ta sécurité compte.</b> Ne partage jamais tes mots de passe, codes de vérification, informations bancaires ou documents sensibles avec des inconnus.</p></div>
+
+      <div class="safety-banner reveal">
+        <span class="safety-symbol">⌑</span>
+        <p><b>Ta sécurité compte.</b> Ne partage jamais tes mots de passe, codes de vérification, informations bancaires ou documents sensibles avec des inconnus.</p>
+      </div>
     </section>
 
     <section class="faq-section section">
       <div class="section-tag reveal"><span>05</span> LES QUESTIONS QU'ON SE POSE</div>
-      <div class="faq-layout"><h2 class="reveal">Avant de dire<br><em>bonjour…</em></h2><div class="faq-list reveal">
-        <details><summary>Qui peut rejoindre Échange de Contacts ? <span>＋</span></summary><p>Toute personne intéressée par les rencontres, le réseautage et le partage, à condition de respecter les règles de la communauté.</p></details>
-        <details><summary>Est-ce gratuit de rejoindre le groupe ? <span>＋</span></summary><p>Le site ne demande aucun paiement pour accéder au lien d'invitation. Méfie-toi de toute personne qui réclamerait de l'argent en se faisant passer pour un administrateur.</p></details>
-        <details><summary>Ma demande sera-t-elle acceptée automatiquement ? <span>＋</span></summary><p>Pas nécessairement. Si l'approbation des nouveaux membres est activée, les administrateurs devront accepter ta demande.</p></details>
-        <details><summary>Les contacts et les opportunités sont-ils garantis ? <span>＋</span></summary><p>Non. Les échanges entre membres ne constituent pas une garantie. Vérifie toujours les informations, les offres et l'identité de tes interlocuteurs.</p></details>
-        <details><summary>Comment protéger mon numéro et mes informations ? <span>＋</span></summary><p>Ne partage que les informations que tu souhaites communiquer. N'envoie jamais de codes de sécurité, mots de passe ou données bancaires.</p></details>
-      </div></div>
+
+      <div class="faq-layout">
+        <h2 class="reveal">Avant de dire<br><em>bonjour…</em></h2>
+
+        <div class="faq-list reveal">
+          <details>
+            <summary>Qui peut rejoindre Échange de Contacts ? <span>＋</span></summary>
+            <p>Toute personne intéressée par les rencontres, le réseautage et le partage, à condition de respecter les règles de la communauté.</p>
+          </details>
+
+          <details>
+            <summary>Est-ce gratuit de rejoindre le groupe ? <span>＋</span></summary>
+            <p>Le site ne demande aucun paiement pour accéder au lien d'invitation. Méfie-toi de toute personne qui réclamerait de l'argent en se faisant passer pour un administrateur.</p>
+          </details>
+
+          <details>
+            <summary>Ma demande sera-t-elle acceptée automatiquement ? <span>＋</span></summary>
+            <p>Pas nécessairement. Si l'approbation des nouveaux membres est activée, les administrateurs devront accepter ta demande.</p>
+          </details>
+
+          <details>
+            <summary>Les contacts et les opportunités sont-ils garantis ? <span>＋</span></summary>
+            <p>Non. Les échanges entre membres ne constituent pas une garantie. Vérifie toujours les informations, les offres et l'identité de tes interlocuteurs.</p>
+          </details>
+
+          <details>
+            <summary>Comment protéger mon numéro et mes informations ? <span>＋</span></summary>
+            <p>Ne partage que les informations que tu souhaites communiquer. N'envoie jamais de codes de sécurité, mots de passe ou données bancaires.</p>
+          </details>
+        </div>
+      </div>
     </section>
 
-    <section class="final-cta" id="rejoindre"><div class="cta-stars">✳ <span>✦</span> ✳</div><div class="section-tag cta-tag">LA SUITE S'ÉCRIT AVEC TOI</div><h2>Une nouvelle connexion<br>t'attend peut-être <em>ici.</em></h2><p>Ne reste pas spectateur. Viens découvrir les personnes, les idées et les conversations qui font vivre Échange de Contacts.</p><a class="button button-light" href="https://chat.whatsapp.com/HqL2VlmfJvXASSTS8LPaEp?s=cl&p=a&iam=2" target="_blank" rel="noopener noreferrer"><span>◉</span> Rejoindre Échange de Contacts <b>↗</b></a><small>Tu seras redirigé vers WhatsApp.</small></section>
+    <section class="final-cta" id="rejoindre">
+      <div class="cta-stars">✳ <span>✦</span> ✳</div>
+      <div class="section-tag cta-tag">LA SUITE S'ÉCRIT AVEC TOI</div>
+      <h2>Une nouvelle connexion<br>t'attend peut-être <em>ici.</em></h2>
+      <p>Ne reste pas spectateur. Viens découvrir les personnes, les idées et les conversations qui font vivre Échange de Contacts.</p>
+
+      <a class="button button-light" href="https://chat.whatsapp.com/HqL2VlmfJvXASSTS8LPaEp?s=cl&p=a&iam=2" target="_blank" rel="noopener noreferrer">
+        <span>◉</span> Rejoindre Échange de Contacts <b>↗</b>
+      </a>
+
+      <small>Tu seras redirigé vers WhatsApp.</small>
+    </section>
+
   </main>
 
   <footer class="footer">
-    <div class="footer-main"><a class="brand footer-brand" href="#accueil"><span class="brand-symbol"><span>É</span></span><span class="brand-name">ÉCHANGE <b>DE CONTACTS</b><small>CONNECTER • ÉCHANGER • GRANDIR</small></span></a><p>Les meilleures histoires commencent parfois<br>par un simple échange.</p><a class="footer-top" href="#accueil">RETOUR EN HAUT ↑</a></div>
-    <div class="footer-bottom"><span>© <span id="year"></span> ÉCHANGE DE CONTACTS. TOUS DROITS RÉSERVÉS.</span><div><a href="#confiance">Nos engagements</a><a href="confidentialite.html">Confidentialité</a><a href="https://chat.whatsapp.com/HqL2VlmfJvXASSTS8LPaEp?s=cl&p=a&iam=2" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a></div></div>
+    <div class="footer-main">
+      <a class="brand footer-brand" href="#accueil">
+        <span class="brand-symbol"><span>É</span></span>
+        <span class="brand-name">
+          ÉCHANGE <b>DE CONTACTS</b>
+          <small>CONNECTER • ÉCHANGER • GRANDIR</small>
+        </span>
+      </a>
+
+      <p>Les meilleures histoires commencent parfois<br>par un simple échange.</p>
+      <a class="footer-top" href="#accueil">RETOUR EN HAUT ↑</a>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> ÉCHANGE DE CONTACTS. TOUS DROITS RÉSERVÉS.</span>
+      <div>
+        <a href="#confiance">Nos engagements</a>
+        <a href="confidentialite.html">Confidentialité</a>
+        <a href="https://chat.whatsapp.com/HqL2VlmfJvXASSTS8LPaEp?s=cl&p=a&iam=2" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
+      </div>
+    </div>
   </footer>
+
   <a class="floating-wa" href="https://chat.whatsapp.com/HqL2VlmfJvXASSTS8LPaEp?s=cl&p=a&iam=2" target="_blank" rel="noopener noreferrer" aria-label="Rejoindre le groupe sur WhatsApp">◉</a>
+
   <script src="script.js"></script>
+
 </body>
 </html>
