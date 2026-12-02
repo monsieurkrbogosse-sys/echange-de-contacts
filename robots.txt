@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kensy5.github.io/echange-de-contacts/sitemap.xml
